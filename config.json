@@ -1,0 +1,25 @@
+{
+  "DESIGN_NAME": "riscv_core",
+  "VERILOG_FILES": [
+    "dir::src/alu.sv",
+    "dir::src/control_unit.sv",
+    "dir::src/data_memory.sv",
+    "dir::src/imm_gen.sv",
+    "dir::src/instruction_memory.sv",
+    "dir::src/program_counter.sv",
+    "dir::src/register_file.sv",
+    "dir::src/riscv_core.sv",
+    "dir::src/systolic_accelerator.sv",
+    "dir::src/processing_element.sv",
+    "dir::src/systolic_array_2x2.sv",
+    "dir::src/accelerator_register_bank.sv",
+    "dir::src/parameterized_systolic_array.sv",
+    "dir::src/scalable_accelerator_storage.sv",
+    "dir::src/scalable_accelerator_controller.sv",
+    "dir::src/scalable_accelerator.sv"
+  ],
+  "PDK": "sky130A",
+  "STD_CELL_LIBRARY": "sky130_fd_sc_hd",
+  "CLOCK_PERIOD": 10,
+  "CLOCK_PORT": "clk"
+}
