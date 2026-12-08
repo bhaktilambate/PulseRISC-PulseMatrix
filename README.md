@@ -120,41 +120,6 @@ The final run completed with zero RTL lint warnings. Timing checks passed across
 | PDK | SkyWater SKY130A |
 | Integration environment | LanEx |
 
-## Repository Structure
-
-```text
-PulseRISC-PulseMatrix/
-│
-├── src/
-│   ├── riscv_core.sv
-│   ├── control_unit.sv
-│   ├── register_file.sv
-│   ├── instruction_memory.sv
-│   ├── scalable_accelerator_controller.sv
-│   ├── scalable_accelerator_storage.sv
-│   └── ...
-│
-├── verify/
-│   ├── tb_pulserisc_integration.sv
-│   ├── tb_scalable_cpu_integration.sv
-│   ├── tb_scalable_cpu_8x8.sv
-│   └── ...
-│
-├── docs/
-│   ├── architecture/
-│   ├── verification/
-│   └── physical_design/
-│
-├── results/
-│   ├── simulation/
-│   ├── timing/
-│   ├── area/
-│   └── layout/
-│
-├── README.md
-├── LICENSE
-└── .gitignore
-```
 ## Project Highlights
 
 - Processor–accelerator co-design.
